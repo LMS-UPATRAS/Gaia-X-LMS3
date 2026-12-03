@@ -1,0 +1,30 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://registry.lab.gaia-x.eu/v2/context/2411"
+  ],
+  "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#terms-and-conditions-vc",
+  "type": [
+    "VerifiableCredential",
+    "gx:Issuer"
+  ],
+  "issuer": "did:web:lms-upatras.github.io:Gaia-X-LMS2",
+  "issuanceDate": "2026-12-03T08:38:20Z",
+  "validFrom": "2026-12-03T08:38:20Z",
+  "credentialStatus": {
+    "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#status-list",
+    "type": "BitstringStatusList2023"
+  },
+  "credentialSubject": {
+    "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#issuer",
+    "type": "gx:Issuer",
+    "gx:gaiaxTermsAndConditions": "4bd7554097444c960292b4726c2efa1373485e8a5565d94d41195214c5e0ceb3"
+  },
+  "proof": {
+    "type": "JsonWebSignature2020",
+    "created": "2026-12-03T08:38:20Z",
+    "verificationMethod": "did:web:lms-upatras.github.io:Gaia-X-LMS2#key-1",
+    "proofPurpose": "assertionMethod",
+    "jws": "eyJhbGciOiJQUzI1NiIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il0sImtpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMyI2tleS0xIn0..oTAUqUeKmdXrODO9xhn-NaouecS_5U61rBsD_AO9OW8l3GFm3kv_98YvNN4FiGzmruzWndwBpKb-j4wunaVsfLqxFFnzPGE6PnnsLHncyHmNaME9lSjW0GOmsYwwycIeQ62CeBWUX1moCtSrsA59PM7K5wbLR6VI41e29R9ACq77GrJipbExroGn1nm8lmNwEoJDzFRbi6CklImL-wYwBhcbg82By-Kc1dZKMsSKjPK0MPPL872ISKYNc2zxApPz6jdjigToj1YMKVUtQRQ8-R6LPERbDLLEBnPbI12cWNvHc7SUtv49SOIb2hyZfietd4mJNG-PLlmC7uwJy89YxNwtTN5BoiFfyDuAurlIsMdSYIojaMrM6ifHg_Mo62jChTUOgR0Br2vMdZ4Rxm-2CXwJLE-mNompaCjlRg-YJRh8WzkFhfOKiyPpnnEJyIuCf0Ax3FM_YLLxKTt85-MII_KdRBgENxfoDF3RIiXF5e3ljdlcPRigidsZJ-gy3M_b7mKZCC-x69iF9Y9fVM16tr7UxRDZCX0PKrkk9rr3gOxuVt1NrIqQ86pBaGDpyGhm_cCwCPlTdM3_htUXvGsuZup1Zicv4guTOwGd2bco3yM0L1-N6cX15UtwBmozYIeIVpiCedeicxUiC30zYJk4DDgW-w4HFafnI6m-XskZHvI"
+  }
+}

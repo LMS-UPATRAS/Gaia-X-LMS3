@@ -1,0 +1,42 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://w3id.org/gaia-x/2411#",
+    {
+      "schema": "https://schema.org/",
+      "gx": "https://w3id.org/gaia-x/2411#"
+    }
+  ],
+  "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#participant-vc",
+  "type": [
+    "VerifiableCredential",
+    "gx:LegalPerson"
+  ],
+  "issuer": "did:web:lms-upatras.github.io:Gaia-X-LMS2",
+  "validFrom": "2026-12-03T08:38:18Z",
+  "credentialStatus": {
+    "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#status-list",
+    "type": "BitstringStatusList2023"
+  },
+  "credentialSubject": {
+    "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3",
+    "type": "gx:LegalPerson",
+    "schema:name": "Laboratory of Manufacturing Systems and Automations",
+    "gx:registrationNumber": {
+      "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#registration"
+    },
+    "gx:headquartersAddress": {
+      "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#address"
+    },
+    "gx:legalAddress": {
+      "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#address"
+    }
+  },
+  "proof": {
+    "type": "JsonWebSignature2020",
+    "created": "2026-12-03T08:38:18Z",
+    "verificationMethod": "did:web:lms-upatras.github.io:Gaia-X-LMS2#key-1",
+    "proofPurpose": "assertionMethod",
+    "jws": "eyJhbGciOiJQUzI1NiIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il0sImtpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMyI2tleS0xIn0..fMkLs1aF-7IGK0DZ1Tchy9m1jP6MMKbEKOcs-9ZflSatANAXQbGV2b8CE5SMkW3A3Q_kdVi_-X8SCowkOd6FaNGveBC1CRY41xKWeERFS8A8IpUYqTOj5zNZxxSh8QAXHh0WC7BT80o7gidh5QcQCPWYOM_dDeQcBnvuoKLwVUqRdXgno7XCXJrzb97sCUDif9Hs4DaLRJAZWDKPDasTuZtGjtzDC4QH4Mj4z4hzApLGJcQH9W0HNW1pNjylQ3VhTvxOLtyE3cip8TQGhz8FO9meBcK8Lo5xSP6jBOxYr-dtGIoT-qRwuetdDxMWNUnCF3_3yDsZKUncXMXCS6oy85KdFsTgaIpRzoSF2sZ1ai0Qqe6lvJ-orI5QByLXCzVOFWvRrOIf5UjrMVCPKYOeSCeSdPRrt8JfmjmSYi0MDZy83gz35GGZxFXQOC_WcbVm_hybu5I7npMXZuqSKdHDZfPb2C4Q3iKe-7F7NAyrQKBXNMz7QxkdZmm5dEXXE6pIspfttY5DyrjjK3J3-yqhS5pp49PjPaZMfVUIgAmBfVfPUBwpCGQeqL2UAwJPW624MQdLUv4ECQeDlPbXfmeavmtV6aHLpTAz6PKHxiqhzu_0zvYZcc48FmsGGlDgJpFW3MKZKvPolvLv5Twh3vGHPs64qQJS2O14uf3SZmF6wTw"
+  }
+}

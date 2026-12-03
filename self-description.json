@@ -1,0 +1,164 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://w3id.org/gaia-x/2411#",
+    {
+      "gx": "https://w3id.org/gaia-x/2411#"
+    }
+  ],
+  "type": [
+    "VerifiablePresentation"
+  ],
+  "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#self-description-vp",
+  "holder": "did:web:lms-upatras.github.io:Gaia-X-LMS3",
+  "verifiableCredential": [
+    {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://w3id.org/gaia-x/2411#",
+        {
+          "schema": "https://schema.org/",
+          "gx": "https://w3id.org/gaia-x/2411#"
+        }
+      ],
+      "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#participant-vc",
+      "type": [
+        "VerifiableCredential",
+        "gx:LegalPerson"
+      ],
+      "issuer": "did:web:lms-upatras.github.io:Gaia-X-LMS2",
+      "validFrom": "2026-12-03T08:38:18Z",
+      "credentialStatus": {
+        "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#status-list",
+        "type": "BitstringStatusList2023"
+      },
+      "credentialSubject": {
+        "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3",
+        "type": "gx:LegalPerson",
+        "schema:name": "Laboratory of Manufacturing Systems and Automations",
+        "gx:registrationNumber": {
+          "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#registration"
+        },
+        "gx:headquartersAddress": {
+          "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#address"
+        },
+        "gx:legalAddress": {
+          "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#address"
+        }
+      },
+      "proof": {
+        "type": "JsonWebSignature2020",
+        "created": "2026-12-03T08:38:18Z",
+        "verificationMethod": "did:web:lms-upatras.github.io:Gaia-X-LMS2#key-1",
+        "proofPurpose": "assertionMethod",
+        "jws": "eyJhbGciOiJQUzI1NiIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il0sImtpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMyI2tleS0xIn0..fMkLs1aF-7IGK0DZ1Tchy9m1jP6MMKbEKOcs-9ZflSatANAXQbGV2b8CE5SMkW3A3Q_kdVi_-X8SCowkOd6FaNGveBC1CRY41xKWeERFS8A8IpUYqTOj5zNZxxSh8QAXHh0WC7BT80o7gidh5QcQCPWYOM_dDeQcBnvuoKLwVUqRdXgno7XCXJrzb97sCUDif9Hs4DaLRJAZWDKPDasTuZtGjtzDC4QH4Mj4z4hzApLGJcQH9W0HNW1pNjylQ3VhTvxOLtyE3cip8TQGhz8FO9meBcK8Lo5xSP6jBOxYr-dtGIoT-qRwuetdDxMWNUnCF3_3yDsZKUncXMXCS6oy85KdFsTgaIpRzoSF2sZ1ai0Qqe6lvJ-orI5QByLXCzVOFWvRrOIf5UjrMVCPKYOeSCeSdPRrt8JfmjmSYi0MDZy83gz35GGZxFXQOC_WcbVm_hybu5I7npMXZuqSKdHDZfPb2C4Q3iKe-7F7NAyrQKBXNMz7QxkdZmm5dEXXE6pIspfttY5DyrjjK3J3-yqhS5pp49PjPaZMfVUIgAmBfVfPUBwpCGQeqL2UAwJPW624MQdLUv4ECQeDlPbXfmeavmtV6aHLpTAz6PKHxiqhzu_0zvYZcc48FmsGGlDgJpFW3MKZKvPolvLv5Twh3vGHPs64qQJS2O14uf3SZmF6wTw"
+      }
+    },
+    {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://w3id.org/gaia-x/2411#",
+        {
+          "vcard": "https://www.w3.org/2006/vcard/ns#",
+          "gx": "https://w3id.org/gaia-x/2411#"
+        }
+      ],
+      "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#address-vc",
+      "type": [
+        "VerifiableCredential",
+        "gx:Address"
+      ],
+      "issuer": "did:web:lms-upatras.github.io:Gaia-X-LMS2",
+      "validFrom": "2026-12-03T08:38:12Z",
+      "credentialStatus": {
+        "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#status-list",
+        "type": "BitstringStatusList2023"
+      },
+      "credentialSubject": {
+        "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#address",
+        "type": "gx:Address",
+        "gx:region": "EL63",
+        "vcard:street-address": "University of Patras, Department of Mechanical Engineering and Aeronautics",
+        "vcard:postal-code": "26504",
+        "vcard:locality": "Rio, Patras",
+        "gx:countryCode": "GR"
+      },
+      "proof": {
+        "type": "JsonWebSignature2020",
+        "created": "2026-12-03T08:38:12Z",
+        "verificationMethod": "did:web:lms-upatras.github.io:Gaia-X-LMS2#key-1",
+        "proofPurpose": "assertionMethod",
+        "jws": "eyJhbGciOiJQUzI1NiIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il0sImtpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMyI2tleS0xIn0..gOJc8veAluG1W2-HSsAFm99qYHS4pA77R1EVVx4IQOESu3XeVRGdrobewcq07Ci5xNb_ZfPIg-3gcGB1aBU9UTElDMmvhL78QbS-TUZ08ui0d4GW0isqV7_OX2XMYZGJGNRD4W0w7KwIyEIu3uUwK3qfxajVbKzigChJ-z5JZ1UhVVsGIBAgHRg9ntXe2KrNojgOdLu8DE6ShAXWt9-NDJCFR0s8h1DmS0HnPGMe8gRzdm0smtBGmLSXLluj-7F-X_mT1_qG8k8W5Bvock7eX_P2fRiPk_j-2oJAvJ5kdYNUJadz91Y2ym-QzdF6UMzusGJ6nPsl86b385WgrRTTFbgAAeQOVGO4pPfMDrpQdI0tXSFEDhLOwN7bItCVUO3QvEWWvkKMZI73ObDd0osVUex14KCrTNLP39qz5UaL6S1VKDmU_n2ljcyvDBdBX17zQbGwTs8qAMBanbSAvl-4nD4mGD-oP2AEbolWYjoO7RGInW0yr8Hc5qToXsfM58KObA7UPoEaGzz_2hijPCOjxhk22WR1VgMEKUoxyvHqqDvZt5h8RY6GLOEGcOZ-vzQs83BxDNOwR2RYBzZe9aP4S35xPsHb_wHBmpJQdHy1rQ4RTyIeSkWkAH7A4NnBjYX1eluj0knFiJBJhvwjQBPx2VCiEzvpiWSNa8r6r1bklkM"
+      }
+    },
+    {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://w3id.org/gaia-x/2411#",
+        {
+          "gx": "https://w3id.org/gaia-x/2411#"
+        }
+      ],
+      "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#registration-vc",
+      "type": [
+        "VerifiableCredential",
+        "gx:RegistrationNumber",
+        "gx:VatID"
+      ],
+      "issuer": "did:web:lms-upatras.github.io:Gaia-X-LMS2",
+      "validFrom": "2026-12-03T08:38:16Z",
+      "credentialStatus": {
+        "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#status-list",
+        "type": "BitstringStatusList2023"
+      },
+      "credentialSubject": {
+        "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#registration",
+        "type": "gx:VatID",
+        "gx:vatID": "EL998219694",
+        "gx:countryCode": "GR"
+      },
+      "proof": {
+        "type": "JsonWebSignature2020",
+        "created": "2026-12-03T08:38:16Z",
+        "verificationMethod": "did:web:lms-upatras.github.io:Gaia-X-LMS2#key-1",
+        "proofPurpose": "assertionMethod",
+        "jws": "eyJhbGciOiJQUzI1NiIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il0sImtpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMyI2tleS0xIn0..kofk9GuhihtuADXCJd290dnr16Pexr9nOA3Agl3WSkCv-znBZm3RCi1TIkC60UtWKf5lm-hY2HJsqWL-RNegUx8u0CdB91JwHr-rPEyRY2vxoPuuiUrfhFYm2GcS5laJa2IQCcmhU6y1d65eCgjI4dYjTeIaYiJe5DteFniG_rDuQUhxErCJeyUtHh4ImH7dU6rdV56Cfio-hZQ2AZ2-MZ6P0u6QR4vEQGxVcyHK6M1Ws2BZ6Xxa0M7OuOUYRYxdm463xYtPxesmQ0vy6VCFs2kmF0i0c1FmJWsNgir8HYVduoKzVXlREjYo5VG_O8qrvCdC1CTWPolgTHchQhsP6PDCFs1e0-8-phZIodqAaLrmdK_8WXTk9SO7qnZvbi6NLYA7YaDURY0mML4dBBNWR9XV9cKjoZt6QGWjuXjpNdRzsF9yIiFBi41eYAPUdPQS0541udLTWysVxs_-UYTWy0oMn-X16A0bpfxEAVVm_boQfGjr0md6dsnOGr8rDx2qKPv1KpeZqBFMEgVVk220KKEdH_9qd_yuwmD0qiAP0hl3s2avzJz-Hcu9jVF5eGA8wAFH4q9JNq3_SXC8KF5ha3oAks1b7ZH7nJtkPrivMDTNP98I6C5DM0TIRyJkUPVVQbd3n5pedWYCFJpsoNWxePTTx7tCc02lV35dJXMV9M8"
+      }
+    },
+    {
+      "@context": [
+        "https://www.w3.org/ns/credentials/v2",
+        "https://registry.lab.gaia-x.eu/v2/context/2411"
+      ],
+      "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#terms-and-conditions-vc",
+      "type": [
+        "VerifiableCredential",
+        "gx:Issuer"
+      ],
+      "issuer": "did:web:lms-upatras.github.io:Gaia-X-LMS2",
+      "issuanceDate": "2026-12-03T08:38:20Z",
+      "validFrom": "2026-12-03T08:38:20Z",
+      "credentialStatus": {
+        "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#status-list",
+        "type": "BitstringStatusList2023"
+      },
+      "credentialSubject": {
+        "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#issuer",
+        "type": "gx:Issuer",
+        "gx:gaiaxTermsAndConditions": "4bd7554097444c960292b4726c2efa1373485e8a5565d94d41195214c5e0ceb3"
+      },
+      "proof": {
+        "type": "JsonWebSignature2020",
+        "created": "2026-12-03T08:38:20Z",
+        "verificationMethod": "did:web:lms-upatras.github.io:Gaia-X-LMS2#key-1",
+        "proofPurpose": "assertionMethod",
+        "jws": "eyJhbGciOiJQUzI1NiIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il0sImtpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMyI2tleS0xIn0..oTAUqUeKmdXrODO9xhn-NaouecS_5U61rBsD_AO9OW8l3GFm3kv_98YvNN4FiGzmruzWndwBpKb-j4wunaVsfLqxFFnzPGE6PnnsLHncyHmNaME9lSjW0GOmsYwwycIeQ62CeBWUX1moCtSrsA59PM7K5wbLR6VI41e29R9ACq77GrJipbExroGn1nm8lmNwEoJDzFRbi6CklImL-wYwBhcbg82By-Kc1dZKMsSKjPK0MPPL872ISKYNc2zxApPz6jdjigToj1YMKVUtQRQ8-R6LPERbDLLEBnPbI12cWNvHc7SUtv49SOIb2hyZfietd4mJNG-PLlmC7uwJy89YxNwtTN5BoiFfyDuAurlIsMdSYIojaMrM6ifHg_Mo62jChTUOgR0Br2vMdZ4Rxm-2CXwJLE-mNompaCjlRg-YJRh8WzkFhfOKiyPpnnEJyIuCf0Ax3FM_YLLxKTt85-MII_KdRBgENxfoDF3RIiXF5e3ljdlcPRigidsZJ-gy3M_b7mKZCC-x69iF9Y9fVM16tr7UxRDZCX0PKrkk9rr3gOxuVt1NrIqQ86pBaGDpyGhm_cCwCPlTdM3_htUXvGsuZup1Zicv4guTOwGd2bco3yM0L1-N6cX15UtwBmozYIeIVpiCedeicxUiC30zYJk4DDgW-w4HFafnI6m-XskZHvI"
+      }
+    },
+    {
+      "@context": "https://www.w3.org/ns/credentials/v2",
+      "type": "EnvelopedVerifiableCredential",
+      "id": "data:application/vc+ld+json+jwt,eyJhbGciOiJQUzI1NiIsInR5cCI6InZjK2p3dCIsImN0eSI6InZjIiwiaXNzIjoiZGlkOndlYjpsbXMtdXBhdHJhcy5naXRodWIuaW86R2FpYS1YLUxNUzIiLCJraWQiOiJkaWQ6d2ViOmxtcy11cGF0cmFzLmdpdGh1Yi5pbzpHYWlhLVgtTE1TMiNrZXktMSIsIng1YyI6WyJNSUlHYXpDQ0JGT2dBd0lCQWdJVUVOUDhUQ1pkc1M2YUd2SGZ4WHhKdDVpY25ad3dEUVlKS29aSWh2Y05BUUVMQlFBd2djWXhDekFKQmdOVkJBWVRBa2RTTVJjd0ZRWURWUVFJREE1WFpYTjBaWEp1SUVkeVpXVmpaVEVQTUEwR0ExVUVCd3dHVUdGMGNtRnpNUjB3R3dZRFZRUUtEQlJWYm1sMlpYSnphWFI1SUc5bUlGQmhkSEpoY3pFOE1Eb0dBMVVFQ3d3elRHRmliM0poZEc5eWVTQnZaaUJOWVc1MVptRmpkSFZ5YVc1bklGTjVjM1JsYlhNZ1lXNWtJRUYxZEc5dFlYUnBiMjV6TVRBd0xnWURWUVFERENkSFlXbGhMVmdnVEdGaWIzSmhkRzl5ZVNCdlppQk5ZVzUxWm1GamRIVnlhVzVuSUZONWMzUXdIaGNOTWpZd05qRTVNVFEwTmpJNFdoY05NamN3TmpFNU1UUTBOakk0V2pDQnhqRUxNQWtHQTFVRUJoTUNSMUl4RnpBVkJnTlZCQWdNRGxkbGMzUmxjbTRnUjNKbFpXTmxNUTh3RFFZRFZRUUhEQVpRWVhSeVlYTXhIVEFiQmdOVkJBb01GRlZ1YVhabGNuTnBkSGtnYjJZZ1VHRjBjbUZ6TVR3d09nWURWUVFMREROTVlXSnZjbUYwYjNKNUlHOW1JRTFoYm5WbVlXTjBkWEpwYm1jZ1UzbHpkR1Z0Y3lCaGJtUWdRWFYwYjIxaGRHbHZibk14TURBdUJnTlZCQU1NSjBkaGFXRXRXQ0JNWVdKdmNtRjBiM0o1SUc5bUlFMWhiblZtWVdOMGRYSnBibWNnVTNsemREQ0NBaUl3RFFZSktvWklodmNOQVFFQkJRQURnZ0lQQURDQ0Fnb0NnZ0lCQU5hR2JBU291SXB4V1NmM3E4WlM4dW9oUlNqeFhpNWNhVE5XSSt1L3FnVWRlb0dKUGRURUNZeVdrelA1UDN1dzZ3cFF3NXlyU3kzWkc0cWZYSm9hSmkyeWppVlNMVWxLY2ovd2RUWndGVWFVUTFQcC95dk1VZnMrNWlBamN1ODdsSjlFZXc5TERZMngvT3AydTFheVhMc3hqRFpJSUVKYU9TVWpJdGpNVURyMlRFckszNDQvVDI0SmpWQjA0bHhhOVZNenZ6UlhtejRJVjJvUVpnU2V1b1lOY1Z6SlRpamNMTm1VTi9qZlIyNHB2d0JuSDZSclgyUzRhSitnR09iMmhtLzZQSHl1eUlYcDRNeVJvNnRHRTN4aGRqR25YQjRDOHg3NG5yOWVoYzlxRkJHYkVWOVJwRlZSTnFIMmJNZnViSThyOWpTWnNaVHRrOUxiQmFFNlJES0FLM3ZMRnd0dldzY0xJZWRBNzFpaVh6dEE2WGJoTVlpbGQybnB2aC9WRXhsRlE2RkowemJtWFVsTnFsRE9kT0VrbUdkNU9jMUdqcENvS0prVHlmeGVjZk52cnJHQ0tCb1dnVHRLOEVURFVlQlNhS29LQ0Z6di9sOUNHVU1XQnk2bWVsUkJzZGJTU3pGQXM3TnNSNSsyd1pRR3NwcXh3aXRDWWdBdWJwOTE5OWpacDJhZkRjR2NuVnBhSVlwY0RzdWlTTEhDbHdyZDh0QWU3cnZLQ0YwNDlFMzROWU1LYWd0dExqaFpNTGd5eXhMVzEzMWJYUk4rYUExTHdTbGdDT3dvVmQvOTg3UEQvYUlIQzlxblVBaWNZaWdCTFB4MEppb2Fmbzh1eWJDVHJjNVBSK2NmZEc0VzIwVzUrUGgyclVnMVMrQ3hlaHpvUll1Ty9FaUFZcmZaQWdNQkFBR2pUekJOTUVzR0ExVWRFUVJFTUVLQ0ZXeHRjeTExY0dGMGNtRnpMbWRwZEdoMVlpNXBiNFlwWkdsa09uZGxZanBzYlhNdGRYQmhkSEpoY3k1bmFYUm9kV0l1YVc4NlIyRnBZUzFZTFV4TlV6SXdEUVlKS29aSWh2Y05BUUVMQlFBRGdnSUJBSXU4MmtkV3NVVTJqK29Va3JZbkVIUHh4cW1QQzJZU0xaWW13UFRENzlFblF3OUt6UVg4d0xUUFJ4bnJkRE5oUm93b2hjSERTOGJzeUMxN1JqNXp0OGt6QWU1cHVJd2JUbG93SDNuSmwvNmlBN0owSVBobDNwaUZteWE4NkFuT2ZBWE9FZUtNdmdZZXhWTXRlYkJicXNlYkN6eFRpVlNlVnpvSC9oMXFLVUtiV2p4dGFNT1c4UjZ4SnVUY0ZCaDlqQkwrZ2hobW93aWtWWi92azFJMU5FR1lsOXNuaWkzalpaeVZ6TTJWSTVMVVlZQ1hiUm5CWGxCaGxFSVg5eE4rV1p3b25FS3BYTnliUWdCYUJwcHRNYnBQVHpHUCtNWGZLQW84YjQ5VUZQVkpRWEM3NnY2WFNucElqTDQrbUlvNllRczB1a1F4S1pFQ1A3SXc4dDRjZnVFUnZ2QSt0N2xzUDRETVFZbi9YQ1dBNWN5Z2hYUm1DRmh6bDg2UnUyT1cvWVJiVExuWExQQzRnM0hXR0NBRUJZd0JMcWU0NmwvUmxOSUs3dDUwTUpvZmRiSHYvUWMxMGJEVkdtM1dVSGR5Z3ZTMDdEUkcwaWNTT3NmUVVRaC9XdTRkaEN4OWo1ZVRlK21nYnM2c2U2V2RlK3pnRTV1S0hKNkk4YkVrOW15Q1BKU1BzN1JpeVJyblhQZk0yYi9DSTRtNDFFWTZ6a3BSSFNaZW1CWDZRemFLK2pIL0pNTHVMWXVRZmVNQnRWVkxobGQwQ2RaUkxhVzhUSWRKWTF3T0VPZFI1clZxcmE4VEVSdUpaRVRQbGQyYy8rZ2hvSW83aVd1ZzZGZTE4VzJWWFp1T0JLM09VcGpuTEFPSll4Z1FxK1RHY1MrTGk2QW5mL3JEcXRPL0RhV08iXX0.eyJAY29udGV4dCI6WyJodHRwczovL3d3dy53My5vcmcvbnMvY3JlZGVudGlhbHMvdjIiLCJodHRwczovL3czaWQub3JnL2dhaWEteC9kZXZlbG9wbWVudCMiXSwidHlwZSI6WyJWZXJpZmlhYmxlQ3JlZGVudGlhbCIsImd4OkxhYmVsQ3JlZGVudGlhbCJdLCJpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMzI2NvbXBsaWFuY2UtbGFiZWwtbW9jayIsImlzc3VlciI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMyIiwidmFsaWRGcm9tIjoiMjAyNi0xMi0wM1QwODozODozMloiLCJ2YWxpZFVudGlsIjoiMjAzMC0wMS0wMVQwMDowMDowMFoiLCJjcmVkZW50aWFsU3ViamVjdCI6eyJpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMzIiwiZ3g6bGFiZWxMZXZlbCI6IlNDIiwiZ3g6ZW5naW5lVmVyc2lvbiI6IjIuOC4xIiwiZ3g6cnVsZXNWZXJzaW9uIjoiQ0QyNS4wMyIsImd4OmNvbXBsaWFudENyZWRlbnRpYWxzIjpbeyJpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMzI3BhcnRpY2lwYW50LXZjIn0seyJpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMzI3JlZ2lzdHJhdGlvbi1udW1iZXItdmMifSx7ImlkIjoiZGlkOndlYjpsbXMtdXBhdHJhcy5naXRodWIuaW86R2FpYS1YLUxNUzMjdGVybXMtYW5kLWNvbmRpdGlvbnMtdmMifSx7ImlkIjoiZGlkOndlYjpsbXMtdXBhdHJhcy5naXRodWIuaW86R2FpYS1YLUxNUzMjYWRkcmVzcy12YyJ9LHsiaWQiOiJkaWQ6d2ViOmxtcy11cGF0cmFzLmdpdGh1Yi5pbzpHYWlhLVgtTE1TMiNwYXJ0aWNpcGFudC12YyJ9LHsiaWQiOiJkaWQ6d2ViOmxtcy11cGF0cmFzLmdpdGh1Yi5pbzpHYWlhLVgtTE1TMiNjb21wbGlhbmNlLWxhYmVsLW1vY2sifV0sImd4OnZhbGlkYXRlZENyaXRlcmlhIjpbImh0dHBzOi8vZG9jcy5nYWlhLXguZXUvcG9saWN5LXJ1bGVzLWNvbW1pdHRlZS9jb21wbGlhbmNlLWRvY3VtZW50LzI1LjAzL2NyaXRlcmlhX3BhcnRpY2lwYW50LyNQQTEuMSJdfX0.vQgo0in4whn4KbXick0u9qcqPcv3iWoLEAhGAT4GZDN_Bfx_Zut5HjSLYaH8G7o3vJtD1tDyTqb3d_pNLiV9AmRBdw3XHuLJ_8OzddZWZpTUwJCaZsppN1ha2D6DX2pqChWKdjc-0D_4sVGOYq7VYYzztKfelIhQeRrDOa4E5OaB5_SKAFDihILuQuh8tE-PVINpg53q5J_KCI8Z7AtBJYnBDREKsY0vc56BP8pUxm32GHj6Fg7Dxi-jQWkqWxaHW5fLAIKfbqjDo6vQd4siSu72OYab2xoDwE7v9SSVRaLkYJ4k7oOT_XA74E0ju4c1GQhFt56kRbFjDE6MK6ujrsngsz493ZChOqtsCmG8A2-l_XFFCVZXEuo7PqKf08iC6--Yi9z2O1nluiBB-z1IEsAOAa9E4WjzfDNeUzCK_Q5sn8Ba8rmZn5pV85bY9Rm57tgbmXIePVcOatuL7Ro4Lyi2417KdTNhM-gV9TCRjykzVFPOajFX83G1K18pw-YtGXZ42I3WuSXwD5EfB43c16Fd_ip3wXk4XyBsMgBIsBNDJHcGhWirNQAoL4zT3FT6JXAD8dZQieDrlXyuqHVzs0EvE32qz7KV0IlqxlMzh5ji8ribYs9w_PkbDK3ACyfA7-zi3zAx_wy9o7C4tvnF2zjpBHz40lk23bA77kA54nA"
+    }
+  ]
+}

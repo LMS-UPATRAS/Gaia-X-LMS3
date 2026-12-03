@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://w3id.org/gaia-x/2411#",
+    {
+      "vcard": "https://www.w3.org/2006/vcard/ns#",
+      "gx": "https://w3id.org/gaia-x/2411#"
+    }
+  ],
+  "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#address-vc",
+  "type": [
+    "VerifiableCredential",
+    "gx:Address"
+  ],
+  "issuer": "did:web:lms-upatras.github.io:Gaia-X-LMS2",
+  "validFrom": "2026-12-03T08:38:12Z",
+  "credentialStatus": {
+    "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#status-list",
+    "type": "BitstringStatusList2023"
+  },
+  "credentialSubject": {
+    "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#address",
+    "type": "gx:Address",
+    "gx:region": "EL63",
+    "vcard:street-address": "University of Patras, Department of Mechanical Engineering and Aeronautics",
+    "vcard:postal-code": "26504",
+    "vcard:locality": "Rio, Patras",
+    "gx:countryCode": "GR"
+  },
+  "proof": {
+    "type": "JsonWebSignature2020",
+    "created": "2026-12-03T08:38:12Z",
+    "verificationMethod": "did:web:lms-upatras.github.io:Gaia-X-LMS2#key-1",
+    "proofPurpose": "assertionMethod",
+    "jws": "eyJhbGciOiJQUzI1NiIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il0sImtpZCI6ImRpZDp3ZWI6bG1zLXVwYXRyYXMuZ2l0aHViLmlvOkdhaWEtWC1MTVMyI2tleS0xIn0..gOJc8veAluG1W2-HSsAFm99qYHS4pA77R1EVVx4IQOESu3XeVRGdrobewcq07Ci5xNb_ZfPIg-3gcGB1aBU9UTElDMmvhL78QbS-TUZ08ui0d4GW0isqV7_OX2XMYZGJGNRD4W0w7KwIyEIu3uUwK3qfxajVbKzigChJ-z5JZ1UhVVsGIBAgHRg9ntXe2KrNojgOdLu8DE6ShAXWt9-NDJCFR0s8h1DmS0HnPGMe8gRzdm0smtBGmLSXLluj-7F-X_mT1_qG8k8W5Bvock7eX_P2fRiPk_j-2oJAvJ5kdYNUJadz91Y2ym-QzdF6UMzusGJ6nPsl86b385WgrRTTFbgAAeQOVGO4pPfMDrpQdI0tXSFEDhLOwN7bItCVUO3QvEWWvkKMZI73ObDd0osVUex14KCrTNLP39qz5UaL6S1VKDmU_n2ljcyvDBdBX17zQbGwTs8qAMBanbSAvl-4nD4mGD-oP2AEbolWYjoO7RGInW0yr8Hc5qToXsfM58KObA7UPoEaGzz_2hijPCOjxhk22WR1VgMEKUoxyvHqqDvZt5h8RY6GLOEGcOZ-vzQs83BxDNOwR2RYBzZe9aP4S35xPsHb_wHBmpJQdHy1rQ4RTyIeSkWkAH7A4NnBjYX1eluj0knFiJBJhvwjQBPx2VCiEzvpiWSNa8r6r1bklkM"
+  }
+}
