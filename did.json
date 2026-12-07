@@ -44,7 +44,7 @@
     {
       "id": "did:web:lms-upatras.github.io:Gaia-X-LMS3#protocol-endpoint",
       "type": "ConnectorProtocolEndpoint",
-      "serviceEndpoint": "http://150.140.148.215:4781/api/protocol/2025-1"
+      "serviceEndpoint": "http://150.140.148.215:4782/api/protocol/2025-1"
     }
   ]
 }
